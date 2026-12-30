@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yurii Karpiuk, Product Engineer: games and LiveOps portfolio</title>
+<meta name="description" content="Mobile, VR and AR games by Yurii Karpiuk, with trailers, screenshots and store links.">
+<meta property="og:title" content="Yurii Karpiuk, Product Engineer">
+<meta property="og:description" content="Mobile, VR and AR games with trailers, screenshots and store links.">
+<meta property="og:image" content="https://yuriikarpiuk.github.io/portfolio/img/og.jpg">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b3140'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-weight='700' font-size='15' text-anchor='middle' fill='%23ffc45c'%3EYK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to all projects</a>
+
+<header class="stage" id="top">
+  <div class="stage-art" id="stageArt" aria-hidden="true"></div>
+  <nav class="bar" aria-label="Main">
+    <a class="name" href="#top">Yurii Karpiuk</a>
+    <div>
+      <a href="#work">Projects</a>
+      <a href="#platform">Platform &amp; AI</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <div class="stage-copy" id="stageCopy" role="tabpanel" aria-live="polite"></div>
+  <div class="shelf" id="shelf" role="tablist" aria-label="Featured projects"></div>
+</header>
+
+<main>
+  <section class="work" id="work">
+    <div class="work-head">
+      <h2>All projects</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects by platform"></div>
+      <div class="filters genres" id="genres" role="group" aria-label="Filter projects by genre"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <noscript><p>This page needs JavaScript to show the projects. You can reach me at karpiukyurii@outlook.com.</p></noscript>
+  </section>
+
+  <section class="platform" id="platform">
+    <h2>The platform behind the games</h2>
+    <p class="lead">At Burny Games I own the LiveOps platform for mobile games with 50M users. I gather requirements, set priorities and ship features from idea to release.</p>
+    <dl>
+      <div><dt>LiveOps tools</dt><dd>Events, in-game content and automation for running live games, across the web front end and backend.</dd></div>
+      <div><dt>Agent harness and MCP tools</dt><dd>They let AI assistants work with the platform directly.</dd></div>
+      <div><dt>Rules and skills for coding agents</dt><dd>A shared set, used by the whole team's agents.</dd></div>
+    </dl>
+  </section>
+
+  <section class="exp" id="experience">
+    <div class="exp-in">
+      <h2>Experience</h2>
+      <ol>
+        <li><span class="when">06/2026 – Present</span><div><h3>Product Engineer, Burny Games</h3><p>LiveOps platform owner. Live events, races, tournaments and in-app purchases for JigLive and Video Solitaire.</p></div></li>
+        <li><span class="when">05/2017 – 06/2026</span><div><h3>Lead Unity Developer, Dream Dev Studio VR</h3><p>Led 5+ VR/MR projects with a team of up to 6 developers. Ran 50+ technical interviews and mentored junior and middle developers.</p></div></li>
+        <li><span class="when">03/2016 – 05/2017</span><div><h3>Unity Developer, Appmania / DreamDev Studio</h3><p>Prototyped 10+ mobile game concepts and built reusable systems that shortened prototyping.</p></div></li>
+        <li><span class="when">02/2015 – 02/2016</span><div><h3>Junior Unity Developer, Fuzzy Button Games</h3><p>Mobile games for Android and iOS with Unity, and AR with Vuforia.</p></div></li>
+      </ol>
+      <p class="award"><strong>Best in Show, Audience Choice.</strong> Death Horizon, Casual Connect Kyiv 2017.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2>Let's talk</h2>
+  <a class="mail" href="mailto:karpiukyurii@outlook.com">karpiukyurii@outlook.com</a>
+  <p><a href="https://www.linkedin.com/in/yuriikarpiuk" target="_blank" rel="noopener">LinkedIn</a><a href="https://t.me/yuriikarpiuk" target="_blank" rel="noopener">Telegram</a><span>Vinnytsia, Ukraine</span></p>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+  <div class="viewer">
+    <div class="screen" id="screen"></div>
+    <div class="strip" id="strip"></div>
+  </div>
+  <div class="info" id="info"></div>
+  <button class="close" id="close" aria-label="Close">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+  </button>
+</dialog>
+
+<script src="projects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
