@@ -91,7 +91,7 @@ img { display: block; }
 /* Platform */
 .platform { background: var(--teal); padding: clamp(56px, 7vw, 104px) var(--pad); }
 .lead { font-size: clamp(19px, 1.9vw, 25px); line-height: 1.45; max-width: 36em; margin-top: 18px; }
-.platform dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px 44px; margin-top: 44px; }
+.platform dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 30px 44px; margin-top: 44px; }
 .platform dt { font: 700 23px/1.2 "Zilla Slab", serif; color: var(--accent); }
 .platform dd { margin: 8px 0 0; color: #dbe4e8; max-width: 30em; }
 
